@@ -39,6 +39,14 @@ If it helps you, a star on this repo helps other people find it.
 
 Every tool is read-only. The limit is 60 calls a minute per network address.
 
+## What an answer looks like
+
+On December 23, 2026, `quote_launch` answered for a first buy of 2.5 SOL on pump.fun:
+
+> Launching on pump.fun with an opening buy of 2.5 SOL costs 2.5 SOL in all, before network fees. It buys 81,596,958 tokens, 8.16% of the supply, and moves the market cap from 27.96 to 32.75 SOL.
+
+The full answer also holds the data behind it, the sources and the time it is from.
+
 ## Connect
 
 ### Claude Code
