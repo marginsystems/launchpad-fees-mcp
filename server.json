@@ -1,0 +1,43 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.marginsystems/launchpad-fees",
+  "title": "Launchpad Fees by Alpha Meme Radar",
+  "description": "What it costs to launch and trade a token on each launchpad, and how close a token is to graduating.",
+  "websiteUrl": "https://alphamemeradar.com/tools/launchpad-fees",
+  "icons": [
+    {
+      "src": "https://alphamemeradar.com/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/marginsystems/launchpad-fees-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://alphamemeradar.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "launchpad-fees-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "LAUNCHPAD_FEES_MCP_URL",
+          "description": "Another MCP address (default: https://alphamemeradar.com/mcp)",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "launchpad-fees-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.marginsystems/launchpad-fees",
+  "description": "MCP server: compare token launchpads such as pump.fun, Raydium LaunchLab and four.meme by launch cost, trading fees and graduation, read from the chain.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Margin Systems",
+  "homepage": "https://alphamemeradar.com/tools/launchpad-fees",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marginsystems/launchpad-fees-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/marginsystems/launchpad-fees-mcp/issues"
+  },
+  "bin": {
+    "launchpad-fees-mcp": "bin/launchpad-fees-mcp.mjs"
+  },
+  "files": ["bin", "src", "server.json"],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pump-fun", "launchpad", "memecoin", "bonding-curve", "solana", "token-launch"],
+  "scripts": {
+    "test": "node --test"
+  }
+}

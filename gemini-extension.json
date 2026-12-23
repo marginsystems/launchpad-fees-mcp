@@ -1,0 +1,10 @@
+{
+  "name": "launchpad-fees",
+  "version": "1.0.0",
+  "description": "MCP server: compare token launchpads such as pump.fun, Raydium LaunchLab and four.meme by launch cost, trading fees and graduation, read from the chain.",
+  "mcpServers": {
+    "launchpad-fees": {
+      "httpUrl": "https://alphamemeradar.com/mcp"
+    }
+  }
+}

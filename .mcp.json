@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "launchpad-fees": {
+      "type": "http",
+      "url": "https://alphamemeradar.com/mcp"
+    }
+  }
+}
